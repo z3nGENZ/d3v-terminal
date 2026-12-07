@@ -1,0 +1,302 @@
+=== CAPABILITIES ===
+CapInh:	0000000000000000
+CapPrm:	000001ffffb7cfff
+CapEff:	000001ffffb7cfff
+CapBnd:	000001ffffb7cfff
+CapAmb:	0000000000000000
+/usr/sbin/capsh
+Current: =ep cap_net_admin,cap_net_raw,cap_sys_ptrace,cap_sys_boot-ep
+Bounding set =cap_chown,cap_dac_override,cap_dac_read_search,cap_fowner,cap_fsetid,cap_kill,cap_setgid,cap_setuid,cap_setpcap,cap_linux_immutable,cap_net_bind_service,cap_net_broadcast,cap_ipc_lock,cap_ipc_owner,cap_sys_module,cap_sys_rawio,cap_sys_chroot,cap_sys_pacct,cap_sys_admin,cap_sys_nice,cap_sys_resource,cap_sys_time,cap_sys_tty_config,cap_mknod,cap_lease,cap_audit_write,cap_audit_control,cap_setfcap,cap_mac_override,cap_mac_admin,cap_syslog,cap_wake_alarm,cap_block_suspend,cap_audit_read,cap_perfmon,cap_bpf,cap_checkpoint_restore
+Ambient set =
+Current IAB: !cap_net_admin,!cap_net_raw,!cap_sys_ptrace,!cap_sys_boot
+Securebits: 00/0x0/1'b0 (no-new-privs=1)
+ secure-noroot: no (unlocked)
+ secure-no-suid-fixup: no (unlocked)
+ secure-keep-caps: no (unlocked)
+ secure-no-ambient-raise: no (unlocked)
+uid=0(root) euid=0(root)
+gid=0(root)
+groups=
+Guessed mode: HYBRID (4)
+=== EXISTING TAILSCALE SERVICES ===
+Unit tailscaled.service could not be found.
+=== ROUTING ===
+default via 198.19.0.1 dev host0 
+198.19.0.0/30 dev host0 proto kernel scope link src 198.19.0.2 
+fd8b:4f84:7d32:99::/64 dev host0 proto kernel metric 256 pref medium
+fe80::/64 dev host0 proto kernel metric 256 pref medium
+default via fd8b:4f84:7d32:99::1 dev host0 metric 1024 pref medium
+=== OUTBOUND INTERNET ===
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 302 Found
+Content-Security-Policy: default-src 'none';connect-src 'self' https://*.tailscale.com wss://*.tailscale.com https://log.tailscale.io https://api.stripe.com https://maps.googleapis.com;font-src 'self';frame-src https://js.stripe.com https://hooks.stripe.com;img-src * data:;manifest-src 'self';script-src 'self' 'wasm-unsafe-eval' 'sha384-3nG5/fGz8DYPdNiEbS57cfE1xOEnPeu0leyLBrcfh2fMFk2PgbhX/1eX39Nj70Jp' 'sha384-n1bJtM1wQsBOtlXq973kmGGtBLsJKOvr+gKBuYhxStK/LS3NgJ0dEp2sAgrshemR' https://js.stripe.com https://maps.googleapis.com;style-src 'self' 'unsafe-inline';frame-ancestors 'none';report-uri /csp-report;report-to default
+Content-Type: text/html; charset=utf-8
+Date: Sat, 05 Dec 2026 15:43:58 GMT
+Location: /welcome
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"default","max_age":10886400,"endpoints":[{"url":"/csp-report"}],"include_subdomains":true}
+=== EXISTING CLIENT FILES ===
+total 28G
+drwxr-xr-x   1 nobody nogroup   80 Dec  5 13:39 .
+drwxr-xr-x   9 nobody nogroup  170 Jan  1  1980 ..
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 adobe-connector-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 aftership
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 agentman-skills-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 agenttask-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 agoda
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 ahrefs-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 ai-manga-studio-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 airtable
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 app-00widget
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 argos
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 arketa-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 asana
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 aura-historia-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 authdc
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 avatar-media-generation
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 basecamp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 beehiiv-connector-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 box-cli
+-rwxr-xr-x   2 nobody nogroup  45M Jan  1  1980 browser-broker
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 browser-service
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 builtin-artifacts
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 bulkpublish
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 calendly
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 canva
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 capital-one-shopping-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 careem-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 carrefour
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 cars
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 certarc-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 chavruti-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 circle-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 circleback-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 close-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 cloudflare
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 clutch-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 crosswalk-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 crunchbase-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 cult-beauty
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 deal-ai-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 debenhams
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 deepl-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 deglaze-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 descript-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 despegar
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 device-data
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 dns-doctor-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 doordash-mcp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 dreamrender-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 dropbox
+-rwxr-xr-x   2 nobody nogroup  47M Jan  1  1980 duffel
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 easyjet
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 edits
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 edits-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 eight-sleep
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 elevenlabs-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 engentfy-cadence-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 estimatekit-connector-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 etsy-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 evernote
+-rwxr-xr-x   2 nobody nogroup  26M Jan  1  1980 expedia
+-rwxr-xr-x   2 nobody nogroup  32M Jan  1  1980 facebook-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 feature-request
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 fever-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 fidexa-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 figma
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 filament-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 financial-datasets-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 find-a-pro-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 findtime-io-connector-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 flightaware
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 flights
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 flow-state-endurance-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 flux
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 forthclear-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 function-health
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 gamma-connector-cli
+-rwxr-xr-x   2 nobody nogroup  27M Jan  1  1980 genui-display-render
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 geocode
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 getmattered
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 ghl
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 github
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 google-travel
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 gopuff-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 grab-mcp
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 granola-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 groundquote-connector-cli
+-rwxr-xr-x   2 nobody nogroup  42M Jan  1  1980 grubhub
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 gumroad-mcp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 gusto-connector-cli
+-rwxr-xr-x   2 nobody nogroup 744M Jan  1  1980 hatch
+-rwxr-xr-x   2 nobody nogroup  15M Jan  1  1980 hatch-browser-lease-helper
+-rwxr-xr-x   2 nobody nogroup 482K Jan  1  1980 hatch-chromium-sandbox
+-rwxr-xr-x   2 nobody nogroup 3.8M Jan  1  1980 hatch-connector-output
+-rwxr-xr-x   2 nobody nogroup  13M Jan  1  1980 hatch-doctor
+-rwxr-xr-x   2 nobody nogroup  14M Jan  1  1980 hatch-execd
+-rwxr-xr-x   2 nobody nogroup  15M Jan  1  1980 hatch-healthd
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 hatch-multicall
+-rwxr-xr-x   2 nobody nogroup  16M Jan  1  1980 hatch-rescue
+-rwxr-xr-x   2 nobody nogroup 2.5M Jan  1  1980 hatch-rescue-systemctl
+-rwxr-xr-x   2 nobody nogroup  11M Jan  1  1980 hatch-rescuectl
+-rwxr-xr-x   2 nobody nogroup  19M Jan  1  1980 hatch-slide-style
+-rwxr-xr-x   2 nobody nogroup  13M Jan  1  1980 hatch-vault
+-rwxr-xr-x   2 nobody nogroup  20M Jan  1  1980 hatch-ws-client
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 hatch-zeitgeist
+-rwxr-xr-x   2 nobody nogroup  20M Jan  1  1980 hatch_gws_auth
+-rwxr-xr-x   2 nobody nogroup  29M Jan  1  1980 hatch_gws_cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 hatch_igd_cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 hatch_messenger_cli
+-rwxr-xr-x   2 nobody nogroup  28M Jan  1  1980 health-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 healthex
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 healthkit-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 hootsuite-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 hotels
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 hubspot-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 ifttt-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 ilu-rennik-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 image-search
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 imap-email
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 ingress-rev-proxy
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 inkmotion
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 inkspired-connector-cli
+-rwxr-xr-x   2 nobody nogroup  38M Jan  1  1980 instacart
+-rwxr-xr-x   2 nobody nogroup  37M Jan  1  1980 instagram-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 instagram-messages-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 instaport-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 intellist-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 jellypod-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 justpark
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 kavak
+-rwxr-xr-x   2 nobody nogroup  28M Jan  1  1980 klaviyo
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 klynx-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 krea-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 kukini
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 lemonpost-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 linear
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 local-falcon-connector-cli
+-rwxr-xr-x   2 nobody nogroup  21M Jan  1  1980 local-search
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 lookfantastic
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 lovable
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 luau-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 lugg
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 luma-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 manufact-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 media-generation
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 media-library
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 meltflex-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 mercury
+-rwxr-xr-x   2 nobody nogroup  47M Jan  1  1980 meta-ads-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 meta-catalog-search
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 moneyforward-me
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 movemate-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 muse-mail
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 myprotein
+-rwxr-xr-x   2 nobody nogroup  19M Jan  1  1980 native-comms-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 notion-cli
+-rwxr-xr-x   2 nobody nogroup  19M Jan  1  1980 onepassword
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 opendoor-connector-cli
+-rwxr-xr-x   2 nobody nogroup  28M Jan  1  1980 opentable
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 opusclip-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 otter-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 outlook-calendar
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 outlook-contacts
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 outlook-mail
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pandadoc-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pantry-persona-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pantryfy-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 paperoffice-ai
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 partypal-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 paypal
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pcexpress
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 peloton
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 peristyle-grocery-cart-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pethubble-connector-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 philips-hue
+-rwxr-xr-x   2 nobody nogroup  21M Jan  1  1980 pickup-briefing-animation
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 piki-connector-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 places
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 plaid
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 playdrop-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 pool
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 postiz-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 postpone-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 printify
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 privsep-test-fully-isolated
+-rwxr-xr-x   2 nobody nogroup  19M Jan  1  1980 product-lists
+-rwxr-xr-x   2 nobody nogroup  28M Jan  1  1980 quickbooks
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 rankify-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 rappi-mcp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 readwise-mcp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 rememberthemilk-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 remote-storage
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 replit
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 revup-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 runway-mcp
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 ryanair
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 ryze-ai-connector-cli
+-rwxr-xr-x   2 nobody nogroup  22M Jan  1  1980 save-to-spotify
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 secondpage-connector-cli
+-rwxr-xr-x   2 nobody nogroup  21M Jan  1  1980 security-ctf
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 sentisense-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 share
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 shelvio-connector-cli
+-rwxr-xr-x   2 nobody nogroup  21M Jan  1  1980 shop-wallet-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 shopback-mcp
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 shopify
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 shopping
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 shopsbuilder-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 siftivo-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 slack
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 solmarrow-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 spawnd
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 spotify-api
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 spreeflo-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 stripe
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 stripe-link
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 studocu-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 subscription-status
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 super-ai-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 superhuman
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 swarm-by-foursquare-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 sweetgreen
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 tabico-connector-cli
+-rwxr-xr-x   2 nobody nogroup  21M Jan  1  1980 tailscale
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 taim-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 tella-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 tessie-api
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 testbunny-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 the-prompting-company-connector-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 threads-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 threads-messages-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 ticketmaster
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 todoist
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 trainingdojo-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 trustandwill-connector-cli
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 tts
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 turo-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 typeform-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 uber-courier
+-rwxr-xr-x   2 nobody nogroup  45M Jan  1  1980 ucp-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 vercel
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 vidiq-mcp
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 vritto-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 vurbalize-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 walmart
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 warp-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 wavelength-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 wearables-display
+-rwxr-xr-x  49 nobody nogroup  72M Jan  1  1980 web-search
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 wendy-connector-cli
+-rwxr-xr-x   2 nobody nogroup  24M Jan  1  1980 withings
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 wix-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 workouter-connector-cli
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 xero-connector-cli
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 zapier
+-rwxr-xr-x 898 nobody nogroup 169M Jan  1  1980 zendesk-connector-cli
+-rwxr-xr-x   2 nobody nogroup  25M Jan  1  1980 zocdoc
+-rwxr-xr-x   2 nobody nogroup  23M Jan  1  1980 zoom
